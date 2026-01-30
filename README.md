@@ -56,4 +56,4 @@ Before you begin, ensure you have the following installed:
 
 ## 📄 License
 
-This project is open-source. Please check the LICENSE file for details.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for the full text.
